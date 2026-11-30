@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; }
+.markdown-content p { margin: 0 0 .65rem; }
+.markdown-content p:last-child { margin-bottom: 0; }
+.markdown-content ul, .markdown-content ol { margin: .5rem 0 .8rem 1.3rem; }
+.markdown-content ul { list-style: disc; }
+.markdown-content ol { list-style: decimal; }
+.markdown-content pre {
+  overflow-x: auto; border: 1px solid #475569; border-radius: .6rem;
+  background: #020617; padding: .8rem; margin: .7rem 0;
+}
+.markdown-content code { border-radius: .2rem; background: #020617; padding: .1rem .25rem; }
+.markdown-content pre code { padding: 0; }
+.markdown-content a { color: #93c5fd; text-decoration: underline; }
